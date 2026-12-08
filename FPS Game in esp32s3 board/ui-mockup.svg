@@ -1,0 +1,170 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="450" viewBox="0 0 320 240">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#59a9dc"/>
+      <stop offset="1" stop-color="#c5e1d3"/>
+    </linearGradient>
+    <linearGradient id="glass" x2="0" y2="1">
+      <stop stop-color="#101923" stop-opacity=".82"/>
+      <stop offset="1" stop-color="#101923" stop-opacity=".48"/>
+    </linearGradient>
+    <pattern id="pixel" width="16" height="16" patternUnits="userSpaceOnUse">
+      <path d="M0 15.5H16M15.5 0V16" stroke="#fff" stroke-opacity=".08"/>
+    </pattern>
+    <filter id="shadow" x="-.4" y="-.4" width="1.8" height="1.8">
+      <feGaussianBlur stdDeviation="2"/>
+    </filter>
+  </defs>
+  <!-- Game view -->
+  <rect width="320" height="240" fill="url(#sky)"/>
+  <circle cx="266" cy="40" r="18" fill="#ffe89a" opacity=".92"/>
+  <path d="M0 93 42 57 70 82 104 48 151 92 183 57 227 91 261 54 320 96V170H0Z" fill="#7999a0"/>
+  <path d="m0 103 41-35 22 17-20 1-19 18 24-7 17 10H0Zm120 0 32-35 26 25-16-5-17 16h-25Zm98 0 43-42 26 29-19-9-24 23h-26Z" fill="#d2e0d8" opacity=".9"/>
+  <path d="M0 119 42 94l28 22 40-31 34 31 39-27 40 27 38-34 59 39v50H0Z" fill="#477759"/>
+  <path d="M0 144h32v16H0zm48-23h32v16H48zm48 12h32v16H96zm48-20h32v16h-32zm48 17h32v16h-32zm48-23h32v16h-32zm32 25h32v16h-32z" fill="#629452"/>
+  <path d="M0 160h320v80H0z" fill="#795a3a"/>
+  <path d="M0 158h320v10H0z" fill="#4a8a43"/>
+  <path d="M0 168h320v8H0z" fill="#68a64a"/>
+  <path d="M14 180h26v14H14zm58-5h32v16H72zm51 15h28v13h-28zm55-22h34v15h-34zm69 17h30v15h-30zm48-14h26v14h-26z" fill="#8a6c45"/>
+  <path d="M20 184h10v4H20m59-4h14v4H79m50 7h12v4h-12m61-20h15v4h-15m72 12h13v4h-13" fill="#9b7a4e"/>
+  <!-- Distant trees -->
+  <g fill="#356443">
+    <rect x="29" y="103" width="7" height="30"/><rect x="17" y="94" width="31" height="21"/>
+    <rect x="288" y="97" width="7" height="34"/><rect x="277" y="88" width="28" height="25"/>
+  </g>
+  <g fill="#4c8050">
+    <rect x="21" y="97" width="22" height="16"/><rect x="281" y="91" width="20" height="18"/>
+  </g>
+  <!-- Enemy -->
+  <g transform="translate(222 111)">
+    <ellipse cx="12" cy="39" rx="14" ry="3" fill="#23352a" opacity=".35" filter="url(#shadow)"/>
+    <rect x="3" y="3" width="18" height="18" fill="#6ba66a"/>
+    <rect x="5" y="7" width="5" height="4" fill="#202c27"/><rect x="15" y="7" width="4" height="4" fill="#202c27"/>
+    <rect x="9" y="13" width="7" height="3" fill="#3b4136"/>
+    <rect x="4" y="22" width="17" height="17" fill="#3c8b91"/>
+    <rect x="0" y="23" width="4" height="15" fill="#6ba66a"/><rect x="21" y="23" width="4" height="15" fill="#6ba66a"/>
+    <rect x="5" y="39" width="6" height="13" fill="#344b8a"/><rect x="14" y="39" width="6" height="13" fill="#344b8a"/>
+  </g>
+  <!-- Area tag -->
+  <g>
+    <path d="M97 8h126l6 6v20H91V14z" fill="url(#glass)" stroke="#d4c17e" stroke-width=".8"/>
+    <path d="M101 12h4v4h-4zm0 12h4v4h-4z" fill="#85c96c"/>
+    <text x="159" y="22" fill="#fff1ba" font-family="Verdana, sans-serif" font-size="8" font-weight="bold" text-anchor="middle" letter-spacing=".8">ĐỒNG BẰNG</text>
+    <text x="159" y="30" fill="#d9e7d8" font-family="Verdana, sans-serif" font-size="5" text-anchor="middle">KHU VỰC AN TOÀN</text>
+  </g>
+  <!-- Health/status -->
+  <g transform="translate(6 7)">
+    <path d="M0 0h63l4 4v11H0z" fill="url(#glass)" stroke="#a9c1c8" stroke-opacity=".55" stroke-width=".7"/>
+    <text x="5" y="7" fill="#f3f5ef" font-family="Verdana, sans-serif" font-size="4.5" font-weight="bold">HP</text>
+    <g transform="translate(16 3)" fill="#f0444f">
+      <path d="M2 1C0-1-2 2 0 4l4 4 4-4C10 2 7-1 5 1L4 2z"/>
+      <path d="M13 1C11-1 9 2 11 4l4 4 4-4c2-2-1-5-3-3l-1 1z"/>
+      <path d="M24 1C22-1 20 2 22 4l4 4 4-4c2-2-1-5-3-3l-1 1z"/>
+      <path d="M35 1C33-1 31 2 33 4l4 4 4-4c2-2-1-5-3-3l-1 1z"/>
+      <path d="M46 1C44-1 42 2 44 4l4 4 4-4c2-2-1-5-3-3l-1 1z"/>
+    </g>
+  </g>
+  <!-- Top-right controls -->
+  <g font-family="Verdana, sans-serif" font-size="5" font-weight="bold" text-anchor="middle">
+    <g transform="translate(250 7)">
+      <rect width="19" height="14" rx="3" fill="url(#glass)" stroke="#c5d6d4" stroke-width=".7"/>
+      <path d="M6 4v6l7-3z" fill="#fff"/>
+      <text x="9.5" y="20" fill="#f4f4e8">TẠM</text>
+    </g>
+    <g transform="translate(274 7)">
+      <rect width="19" height="14" rx="3" fill="url(#glass)" stroke="#c5d6d4" stroke-width=".7"/>
+      <path d="M5 4h9v7H5zM7 2v3m5-3v3" fill="none" stroke="#fff" stroke-width="1"/>
+      <text x="9.5" y="20" fill="#f4f4e8">TÚI</text>
+    </g>
+    <g transform="translate(298 7)">
+      <rect width="17" height="14" rx="3" fill="url(#glass)" stroke="#c5d6d4" stroke-width=".7"/>
+      <path d="M5 7h7m-3-3 3 3-3 3" fill="none" stroke="#fff" stroke-width="1"/>
+    </g>
+  </g>
+  <!-- Crosshair and hit indicator -->
+  <g stroke="#f7f5de" stroke-width="1.2" stroke-linecap="square">
+    <path d="M154 117h5m4 0h5M161 109v5m0 6v5"/>
+  </g>
+  <circle cx="161" cy="117" r="1" fill="#ffd95e"/>
+  <!-- Touch movement controls -->
+  <g>
+    <circle cx="44" cy="154" r="27" fill="#101a22" fill-opacity=".26" stroke="#ebf2e7" stroke-opacity=".62" stroke-width="1"/>
+    <circle cx="44" cy="154" r="12" fill="#dce8df" fill-opacity=".13" stroke="#ebf2e7" stroke-opacity=".25" stroke-width=".8"/>
+    <path d="m44 132 6 8H38zm0 44-6-8h12zm-22-22 8-6v12zm44 0-8 6v-12z" fill="#fff" fill-opacity=".88"/>
+    <circle cx="44" cy="154" r="4" fill="#fff" fill-opacity=".52"/>
+    <rect x="12" y="184" width="24" height="13" rx="6" fill="#18242c" fill-opacity=".72" stroke="#e8e4c9" stroke-opacity=".55" stroke-width=".7"/>
+    <text x="24" y="193" fill="#fff2b7" font-family="Verdana, sans-serif" font-size="5" text-anchor="middle">CHẠY</text>
+  </g>
+  <!-- Action buttons -->
+  <g font-family="Verdana, sans-serif" font-weight="bold" text-anchor="middle">
+    <g>
+      <circle cx="286" cy="153" r="22" fill="#c4492e" fill-opacity=".68" stroke="#ffe0bd" stroke-width="1.2"/>
+      <circle cx="286" cy="153" r="18" fill="none" stroke="#ffb57d" stroke-opacity=".7" stroke-width=".8"/>
+      <path d="M279 147h14v11h-14zm3-3h8v3h-8z" fill="#fff1dc"/>
+      <text x="286" y="164" fill="#fff" font-size="6">BẮN</text>
+    </g>
+    <g>
+      <circle cx="253" cy="181" r="16" fill="#b7792c" fill-opacity=".72" stroke="#ffe7ad" stroke-width="1"/>
+      <path d="M247 181a6 6 0 1 1 3 5m-3-5v5h5" fill="none" stroke="#fff3ce" stroke-width="1.4"/>
+      <text x="253" y="192" fill="#fff" font-size="4.5">NẠP</text>
+    </g>
+    <g>
+      <circle cx="289" cy="200" r="16" fill="#345e84" fill-opacity=".76" stroke="#c7e9ff" stroke-width="1"/>
+      <circle cx="289" cy="198" r="6" fill="none" stroke="#e4f6ff" stroke-width="1.2"/>
+      <path d="M285 198h8m-4-4v8" stroke="#e4f6ff" stroke-width=".8"/>
+      <text x="289" y="210" fill="#fff" font-size="4.5">ỐNG</text>
+    </g>
+    <g>
+      <rect x="211" y="91" width="57" height="17" rx="7" fill="#61458e" fill-opacity=".83" stroke="#e2c7ff" stroke-width="1"/>
+      <path d="m220 99 3-5 3 5 5 1-4 3 1 4-5-2-4 2 1-5-4-3z" fill="#f2d89a"/>
+      <text x="244" y="102" fill="#fff" font-size="6">SKILL</text>
+    </g>
+    <g>
+      <circle cx="270" cy="129" r="17" fill="#427847" fill-opacity=".74" stroke="#d7f0bd" stroke-width="1"/>
+      <path d="M270 118v11m0 0-6-5m6 5 6-5m-12 9h12" fill="none" stroke="#fff" stroke-width="1.5"/>
+      <text x="270" y="139" fill="#fff" font-size="4.5">NHẢY</text>
+    </g>
+  </g>
+  <!-- Weapon and ammo panel -->
+  <g>
+    <path d="M213 47h101v29h-101z" fill="url(#glass)" stroke="#c3d0ca" stroke-opacity=".72" stroke-width=".8"/>
+    <path d="M219 56h18v6h-18zm15-2h10v2h-10zm-9 7 3 8h5l-2-8z" fill="#8999a3" stroke="#17232b" stroke-width=".6"/>
+    <path d="M237 56h6m-15 4h3m12 0h6" stroke="#d8e3df" stroke-width=".8"/>
+    <text x="251" y="55" fill="#f7e6a8" font-family="Verdana, sans-serif" font-size="5.5" font-weight="bold">SÚNG TRƯỜNG</text>
+    <text x="251" y="64" fill="#fff" font-family="Verdana, sans-serif" font-size="7" font-weight="bold">18 <tspan fill="#aebdb8" font-size="5">/ 64</tspan></text>
+    <rect x="251" y="68" width="53" height="3" rx="1.5" fill="#334047"/>
+    <rect x="251" y="68" width="39" height="3" rx="1.5" fill="#8ed16f"/>
+  </g>
+  <!-- Small objective cue -->
+  <g>
+    <rect x="8" y="28" width="73" height="17" rx="3" fill="#101923" fill-opacity=".5" stroke="#c8d6cf" stroke-opacity=".35" stroke-width=".6"/>
+    <path d="m15 33 3 3-3 3-3-3z" fill="#f0d26c"/>
+    <text x="22" y="36" fill="#f1f2de" font-family="Verdana, sans-serif" font-size="4.8">MỤC TIÊU</text>
+    <text x="22" y="42" fill="#c8d9c7" font-family="Verdana, sans-serif" font-size="4.5">Tiêu diệt quái vật</text>
+  </g>
+  <!-- Pixel frame and hotbar -->
+  <rect x="1.5" y="1.5" width="317" height="237" fill="none" stroke="#10171b" stroke-width="3"/>
+  <rect x="0" y="215" width="320" height="25" fill="#10151b" fill-opacity=".84"/>
+  <g transform="translate(22 218)">
+    <g fill="#292e32" stroke="#93989a" stroke-width=".8">
+      <rect width="25" height="19"/><rect x="27" width="25" height="19"/>
+      <rect x="54" width="25" height="19"/><rect x="81" width="25" height="19"/>
+      <rect x="108" width="25" height="19"/><rect x="135" width="25" height="19"/>
+      <rect x="162" width="25" height="19"/><rect x="189" width="25" height="19"/>
+      <rect x="216" width="25" height="19"/>
+    </g>
+    <rect x="81" y="-2" width="25" height="23" fill="none" stroke="#ffe66f" stroke-width="1.5"/>
+    <!-- Pixel item icons -->
+    <path d="M7 5h10v8H7zm2-3h6v3H9z" fill="#b68e59"/>
+    <path d="M33 5h12v8H33z" fill="#677279"/><path d="M36 7h3v2h-3z" fill="#c6d0cc"/>
+    <path d="M62 4h10v10H62z" fill="#467b40"/><path d="M62 4h10v3H62z" fill="#7ab85b"/>
+    <path d="m88 3 8 2-1 3-4-1-3 8-3-1 3-8-3-1z" fill="#c9d1d1"/>
+    <path d="M115 5h12v9h-12z" fill="#5b7d9a"/><path d="M118 7h6v3h-6z" fill="#8edaff"/>
+    <path d="M142 4h9v11h-9z" fill="#52924d"/><path d="M154 5h7v9h-7z" fill="#8a623e"/>
+    <path d="M170 4h10v10h-10z" fill="#ad713d"/><path d="M197 4h9v10h-9z" fill="#704b99"/>
+    <path d="M223 4h11v10h-11z" fill="#4b88a3"/><path d="M225 6h7v2h-7z" fill="#a8e8f4"/>
+    <text x="17" y="17" fill="#fff" font-family="Verdana, sans-serif" font-size="4" text-anchor="end">4</text>
+    <text x="233" y="17" fill="#fff" font-family="Verdana, sans-serif" font-size="4" text-anchor="end">18</text>
+  </g>
+  <rect width="320" height="240" fill="url(#pixel)" pointer-events="none"/>
+</svg>
